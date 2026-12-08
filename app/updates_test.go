@@ -67,19 +67,20 @@ func TestUpdateModalLifecycle(t *testing.T) {
 		TagName: "v0.10.0", Name: "体验改进",
 		Body: "## 下载改进\n\n- 修复下载进度\n- **新增设置**\n\n" + strings.Repeat("更新说明中的长段落。\n\n", 80) + "末尾说明",
 	}
+	const downloadLinkText = "前往 GitHub 发布页下载"
 	for _, size := range [][2]int{{1180, 760}, {900, 600}} {
 		tt.SetSize(size[0], size[1])
 		a.finishUpdateCheck(release, nil)
 		tt.Frame()
 		tt.Frame()
-		for _, text := range []string{"发现新版本 v0.10.0", "当前版本 0.9.0", "下载改进", "前往 GitHub 发布页"} {
+		for _, text := range []string{"发现新版本 v0.10.0", "当前版本 0.9.0", "下载改进", downloadLinkText} {
 			if !tt.HasText(text) {
 				t.Errorf("modal is missing %q", text)
 			}
 		}
 		// Long notes scroll independently, leaving the close action usable.
 		tt.Scroll(float32(size[0]/2), float32(size[1]/2), 0, 10000)
-		if err := tt.Click("前往 GitHub 发布页"); err != nil {
+		if err := tt.Click(downloadLinkText); err != nil {
 			t.Fatal(err)
 		}
 		urls := tt.OpenedURLs()

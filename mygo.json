@@ -1,7 +1,7 @@
 {
   "name": "GUI for zlib",
   "identifier": "io.github.gui-for-zlib",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "license": "MIT",
   "out": "build",
   "icon": "resources/app_icon.png",

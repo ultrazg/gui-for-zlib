@@ -108,7 +108,7 @@ go tool mygo build -platform windows/amd64,darwin/universal,linux/amd64
 zlib-gui/
 ├── main.go                 # 装配：单实例、深链、通知、窗口与事件循环
 ├── mygo.json               # mygo 打包配置（name/identifier/version/urlSchemes）
-├── go.mod / go.sum         # 固定 mygo v0.8.3
+├── go.mod / go.sum         # 固定 mygo v0.9.1
 ├── core/                   # 领域层（零 UI 依赖）
 │   ├── client.go           #   HTTP 会话、Cookie、重定向剥凭据
 │   ├── eapi*.go            #   EAPI 协议：登录/搜索/详情/书单/配额

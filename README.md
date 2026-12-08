@@ -108,7 +108,7 @@ The version number is injected from `mygo.json`'s `version`; the in-app About di
 zlib-gui/
 ├── main.go                 # Wiring: single-instance, deep links, notifications, window & event loop
 ├── mygo.json               # mygo packaging config (name/identifier/version/urlSchemes)
-├── go.mod / go.sum         # pins mygo v0.8.3
+├── go.mod / go.sum         # pins mygo v0.9.1
 ├── core/                   # domain layer (zero UI dependency)
 │   ├── client.go           #   HTTP session, cookies, credential-stripping redirects
 │   ├── eapi*.go            #   EAPI protocol: login/search/detail/lists/quota
