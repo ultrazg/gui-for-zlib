@@ -33,6 +33,10 @@ Z-Library 桌面客户端 —— 基于 [heartleo/zlib](https://github.com/heart
 - **域名检测（doctor）**：并发探测全部白名单镜像，逐条显示可用性与延迟，一键切换可用镜像。
 - **网络代理**：SOCKS5 / HTTP 代理全局转发（搜索、封面、下载、域名检测、登录预检），配置持久化。
 
+## 截图
+
+![最热书单](./screenshots/most-popular.png)![书籍详情](./screenshots/book-detail.png)
+
 ## 快速开始
 
 前置要求：Go 1.27+（`go.mod` 声明 `go 1.27.3`），Windows 上使用 Direct3D 11 无需额外运行时。

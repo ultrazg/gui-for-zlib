@@ -33,6 +33,10 @@ This is a desktop client for Z-Library. Its core logic is built on [heartleo/zli
 - **Domain checker (doctor)**: concurrently probes every whitelisted mirror, shows availability and latency per mirror, and switches to a working mirror in one click.
 - **Network proxy**: SOCKS5 / HTTP proxy forwarding for everything (search, covers, downloads, domain probing, login preflight), persisted across restarts.
 
+## Screenshots
+
+![Most Popular](./screenshots/most-popular.png)![Book Details](./screenshots/book-detail.png)
+
 ## Quick Start
 
 Prerequisites: Go 1.27+ (`go.mod` declares `go 1.27.3`); on Windows, Direct3D 11 needs no extra runtime.
